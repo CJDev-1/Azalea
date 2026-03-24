@@ -1,0 +1,42 @@
+
+// booleans
+
+bool x = true;
+bool y = false;
+
+// ascii characters
+
+char8 x = 'a';
+char8 y = '0';
+
+// unicode characters
+char16 x = '✈️';
+char32 y = '𰻞';
+
+// integer primitives
+
+int8 x = 127; // 8 bit integers and so on
+int16 y = 32767;
+int32 z = 2147483648
+int64 a = 9223372036854775808;
+
+unsigned int8 = 255;
+// and so on...
+
+
+// floating point primitives
+
+float32 x = 3.2342342; // yeah whatever
+float64 y = 3.14159164; // yeah
+
+// pointers
+
+int8 x = 127;
+int8* p = &x;
+
+// variables in heap
+int8* x = new int8;
+
+free(x);
+
+
