@@ -20,7 +20,7 @@ int16 y = 32767;
 int32 z = 2147483648
 int64 a = 9223372036854775808;
 
-unsigned int8 = 255;
+uint8 = 255;
 // and so on...
 
 
